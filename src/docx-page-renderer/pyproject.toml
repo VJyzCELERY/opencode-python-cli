@@ -1,0 +1,17 @@
+[project]
+name = "docx-page-renderer"
+version = "0.1.0"
+description = "Render DOCX files to page images for visual document verification."
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov>=5.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

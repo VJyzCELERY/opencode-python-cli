@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "office-deliverables"
+version = "0.1.0"
+description = "Create, inspect, validate, and render editable DOCX and PPTX deliverables."
+requires-python = ">=3.11"
+dependencies = [
+  "python-docx>=1.1.2",
+  "python-pptx>=1.0.2",
+]
+
+[project.scripts]
+office-deliverables = "office_deliverables.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
